@@ -1,0 +1,21 @@
+/* folha de estilos de CSS3 */
+
+li, dt, dd {
+    line-height: 24px;
+}
+
+.lista-desordenada {
+    list-style-type: none;
+    /* list-style-position: outside; */
+    /* list-style-image: url("images/icon.png")     */
+}
+
+.lista-desordenada li { /* apenas para o atributo li do index */
+    background-image: url("images/icon.png");
+    background-position: 0 8px;
+    background-size: .5rem .5rem;
+    background-repeat: no-repeat;
+    padding-left: 12px;
+} 
+/* centralizar a img no texto indicado da "li" */
+

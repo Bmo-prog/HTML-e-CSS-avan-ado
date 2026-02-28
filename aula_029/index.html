@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    * { /* Seleciona todos os elementos da página */
+        padding: 0; /* Remove o espaçamento interno padrão */
+        margin: 0; /* Remove a margem padrão do navegador */
+        box-shadow: inset 0 0 2px black; /* Coloca uma sombra interna para visualizar os limites (debug visual) */
+    }
+
+    div { /* Seleciona todas as divs */
+        padding: 20px; /* Adiciona 20px de espaçamento interno em cada div */
+    }
+
+    section { /* Seleciona a section (container principal da grid) */
+        display: grid; /* Transforma a section em um container Grid */
+        height: 100vh; /* Define altura total da tela (100% da viewport) */
+
+        grid-template-columns: 
+        [col1-start] 50% /* Início da coluna 1 com 50% da largura */
+        [col1-end col2-start] 50% /* Fim da coluna 1 e início da coluna 2 com 50% */
+        [col2-end]; /* Marca o final da coluna 2 */
+
+        grid-template-rows: 
+        [row] 25vh /* Primeira linha com 25% da altura da tela */
+        [row] 50vh /* Segunda linha com 50% da altura da tela */
+        [row] auto; /* Terceira linha com altura automática */
+    }
+
+    .item1 { /* Primeira div (NAVEGAÇÃO) */
+        grid-row-start: row 1; /* Começa na primeira linha chamada "row" */
+        grid-column-start: col1-start; /* Começa na coluna 1 (⚠️ aqui deveria ser col1-start) */
+        grid-column-end: col2-end; /* Vai até o final da coluna 2 (ocupa largura inteira) */
+    }
+
+    .item2 { /* Segunda div (ARTIGO DIREITA) */
+        grid-row-start: row 2; /* Começa na segunda linha */
+        grid-column-start: col2-start; /* Começa na segunda coluna (lado direito) */
+    }
+
+    .item3 { /* Terceira div (ARTIGO ESQUERDA) */
+        grid-row-start: row 2; /* Começa na segunda linha */
+        grid-column-start: col1-start; /* Começa na primeira coluna (lado esquerdo) */
+    }
+
+    .item4 { /* Quarta div (RODAPÉ) */
+        grid-row-start: row 3; /* Começa na terceira linha */
+        grid-column-start: col1-start; /* Começa na primeira coluna */
+        grid-column-end: col2-end; /* Vai até o final da segunda coluna (ocupa largura inteira) */
+    }
+
+</style>
+</head>
+
+<body>
+    
+    <section> <!-- Container da Grid -->
+        <div class="item1">NAVEGAÇÃO</div> <!-- Linha 1 ocupando largura total -->
+        <div class="item2">ARTIGO DIREITA</div> <!-- Linha 2 coluna direita -->
+        <div class="item3">ARTIGO ESQUERDA</div> <!-- Linha 2 coluna esquerda -->
+        <div class="item4">RODAPÉ</div> <!-- Linha 3 ocupando largura total -->
+    </section>
+
+</body>
+</html>

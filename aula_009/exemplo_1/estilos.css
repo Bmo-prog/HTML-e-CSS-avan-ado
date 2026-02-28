@@ -1,0 +1,12 @@
+/* folha de estilos de CSS3 */
+body {
+    padding: 20px;
+}
+
+p {
+    /* line-height: 20px; */
+    letter-spacing: 0.05em; /*Indicado usar EM */
+    word-spacing: 0.5em;
+}
+
+

@@ -1,0 +1,87 @@
+/* NAV */
+body {
+    margin: 0px; /* Remove a margem padrão que o navegador coloca */
+    padding: 0px; /* Remove o espaçamento interno padrão */
+    font-family: Arial, Helvetica, sans-serif; /* Define a fonte do site */
+    background-color: rgb(7, 7, 8); /* Define um fundo quase preto para a página */
+    height: 100vh; /* Faz o body ocupar 100% da altura da tela */
+}
+
+/* Barra de navegação */
+nav {
+    display: flex; /* Ativa o Flexbox para organizar os links */
+    flex-flow: row nowrap; /* Coloca os itens lado a lado e impede quebra de linha */
+    justify-content: center; /* Centraliza os links horizontalmente */
+    align-items: center; /* Centraliza os links verticalmente */
+    gap: 50px; /* Cria 50px de espaço entre cada link */
+    background-color: rgb(19, 22, 31); /* Define o fundo escuro da barra */
+    height: 20%; /* Faz a nav ocupar 20% da altura do body */
+}
+
+/* Links dentro da navegação */
+nav a {
+    text-decoration: none; /* Remove o sublinhado padrão dos links */
+    border: 1px solid rgb(73, 73, 73); /* Cria uma borda cinza ao redor */
+    border-radius: 50px; /* Deixa as bordas arredondadas (formato de botão) */
+    padding: 10px 60px; /* Espaçamento interno (altura 10px, largura 60px) */
+    color: white; /* Define a cor do texto como branca */
+}
+
+/* Quando passa o mouse por cima do link */
+nav > a:hover {
+    text-decoration: underline; /* Adiciona sublinhado ao passar o mouse */
+    background-color: rgb(72, 72, 78); /* Muda a cor de fundo ao passar o mouse */
+}
+ 
+/* Sociais */
+section {
+    display: flex; /* Ativa o Flexbox para organizar os elementos internos */
+    flex-flow: row nowrap; /* Organiza os elementos lado a lado e impede quebra de linha */
+    justify-content: space-around; /* Distribui os elementos com espaço igual ao redor */
+    align-items: stretch; /* Faz os elementos esticarem para ocupar toda a altura disponível */
+    gap: 20px; /* Espaçamento de 20px entre os elementos */
+    height: 50%; /* Define a altura como 50% do elemento pai */
+    background-color: rgb(14, 15, 17); /* Define o fundo escuro da seção */
+}
+
+section div {
+    display: flex; /* Ativa o Flexbox dentro de cada card */
+    flex-flow: column nowrap; /* Organiza os elementos internos em coluna */
+    align-items: center; /* Centraliza os itens horizontalmente dentro do card */
+    background-color: rgb(43, 45, 49); /* Define a cor de fundo do card */
+    padding: 30px; /* Espaçamento interno de 30px */
+    border: 1px solid rgb(104, 104, 104); /* Define uma borda cinza ao redor */
+    border-radius: 10px; /* Arredonda os cantos do card */
+    margin: 50px 0px; /* Espaçamento externo vertical de 50px */
+}
+
+section > div > img {
+    width: 50px; /* Define a largura da imagem como 50px */
+}
+
+section > div > p {
+    margin-top: 40px; /* Espaço acima do parágrafo */
+    color: lightgrey; /* Define a cor do texto como cinza claro */
+}
+
+/* Footer (Rodapé) */
+footer {
+    display: flex; /* Ativa o Flexbox no rodapé */
+    flex-flow: column nowrap; /* Organiza os elementos em coluna */
+    justify-content: center; /* Centraliza verticalmente */
+    align-items: center; /* Centraliza horizontalmente */
+    padding: 40px; /* Espaçamento interno de 40px */
+}
+
+footer > div {
+    color: rgb(0, 153, 255); /* Define a cor azul do texto */
+    font-size: 32px; /* Define tamanho grande da fonte */
+    font-weight: bold; /* Deixa o texto em negrito */
+    margin-top: 50px; /* Espaçamento acima do elemento */
+}
+
+footer > p {
+    color: grey; /* Define a cor cinza do texto */
+    font-size: 12px; /* Define tamanho pequeno da fonte */
+    margin-top: 50px; /* Espaçamento acima do parágrafo */
+}

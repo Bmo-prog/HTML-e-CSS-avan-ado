@@ -1,0 +1,59 @@
+* {
+    margin: 0px; /* Remove todas as margens padrão de TODOS os elementos da página */
+    padding: 0px; /* Remove todos os espaçamentos internos padrão */
+}
+
+body {
+    background-color: black; /* Define o fundo da página como preto */
+    height: 100vh; /* Faz o body ocupar 100% da altura da tela */
+}
+
+header {
+    display: flex; /* Ativa o Flexbox no cabeçalho */
+    flex-flow: row nowrap; /* Organiza os elementos na horizontal e impede quebra de linha */
+    justify-content: center; /* Centraliza o conteúdo horizontalmente */
+    background-color: orangered; /* Define a cor de fundo do header */
+    color: white; /* Define a cor do texto como branco */
+    padding: 20px; /* Adiciona espaçamento interno de 20px */
+}
+
+section {
+    display: flex; /* Ativa o Flexbox para organizar as colunas */
+    flex-flow: row nowrap; /* Coloca as colunas lado a lado */
+    justify-content: center; /* Centraliza as colunas horizontalmente */
+    align-items: stretch; /* Faz as colunas esticarem para ocupar a mesma altura */
+}
+
+.left-sidebar {
+    flex-grow: 2; /* Ocupa 2 partes do espaço disponível */
+    text-align: center; /* Centraliza o texto */
+    background-color: rgb(0, 132, 255); /* Define cor azul */
+    color: white; /* Texto branco */
+    padding: 20px; /* Espaçamento interno */
+    height: 500px; /* Altura fixa de 500px */
+}
+
+.main-content {
+    flex-grow: 6; /* Ocupa 6 partes do espaço disponível (maior que as laterais) */
+    text-align: center; /* Centraliza o texto */
+    background-color: rgb(91, 39, 160); /* Cor roxa */
+    color: white; /* Texto branco */
+    padding: 20px; /* Espaçamento interno */
+    height: 500px; /* Altura fixa de 500px */
+}
+
+.right-sidebar {
+    flex-grow: 2; /* Ocupa 2 partes do espaço disponível */
+    text-align: center; /* Centraliza o texto */
+    background-color: green; /* Cor verde */
+    color: white; /* Texto branco */
+    padding: 20px; /* Espaçamento interno */
+}
+
+footer {
+    display: flex; /* Ativa o Flexbox no rodapé */
+    justify-content: center; /* Centraliza o conteúdo horizontalmente */
+    background-color: rgb(255, 0, 212); /* Define a cor rosa/roxa do rodapé */
+    color: white; /* Texto branco */
+    padding: 20px; /* Espaçamento interno */
+}

@@ -1,0 +1,95 @@
+* {
+    margin: 0px; /* Remove todas as margens padrão de todos os elementos */
+    padding: 0px; /* Remove todos os espaçamentos internos padrão */
+}
+
+body {
+    display: flex; /* Ativa o Flexbox no body */
+    flex-flow: row nowrap; /* Organiza os elementos na horizontal e impede quebra de linha */
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+    font-family: Arial, Helvetica, sans-serif; /* Define a fonte do texto */
+    font-weight: 600; /* Deixa o texto semi-negrito */
+    background: linear-gradient(to right bottom, rgb(155, 240, 255), rgb(155, 54, 146)); /* Cria um fundo em degradê diagonal */
+    height: 100vh; /* Faz o body ocupar 100% da altura da tela */
+}
+
+form {
+    display: flex; /* Ativa o Flexbox dentro do formulário */
+    flex-flow: column nowrap; /* Organiza os elementos em coluna sem quebra */
+    width: 350px; /* Define largura fixa */
+    height: 450px; /* Define altura fixa */
+    padding: 20px 30px; /* Espaçamento interno (vertical e horizontal) */
+    background-color: white; /* Fundo branco */
+    border-radius: 5px; /* Cantos arredondados */
+    box-shadow: 0 0 8px rgba(0, 0, 0,.5); /* Sombra ao redor do formulário */
+}
+
+.login-close {
+    font-size: 22px; /* Tamanho da fonte */
+    text-align: right; /* Alinha o conteúdo à direita */
+    padding-bottom: 5px; /* Espaçamento inferior */
+}
+
+.login-title {
+    font-size: 32px; /* Tamanho grande para o título */
+    font-weight: bolder; /* Deixa o título mais forte */
+    padding-bottom: 20px; /* Espaçamento abaixo do título */
+    text-align: center; /* Centraliza o texto */
+}
+
+form > div {
+    display: flex; /* Ativa Flexbox nas divs internas */
+    flex-flow: column nowrap; /* Organiza label e input em coluna */
+    justify-content: stretch; /* Faz os elementos ocuparem toda a largura disponível */
+}
+
+form > div > label {
+    font-size: 18px; /* Tamanho da fonte do label */
+    font-weight: bold; /* Deixa o texto em negrito */
+    color: black; /* Cor do texto */
+}
+
+form > div > input {
+    padding: 8px; /* Espaçamento interno */
+    border: 1px solid lightgray; /* Borda cinza clara */
+    border-radius: 5px; /* Cantos arredondados */
+    margin-bottom: 10px; /* Espaçamento abaixo do input */
+}
+
+.login-link-esqueci-senha {
+    text-decoration: none; /* Remove sublinhado */
+    color: rgb(52, 52, 153); /* Define cor azul */
+    font-size: 16px; /* Tamanho da fonte */
+    margin-top: 0px; /* Remove margem superior */
+    margin-bottom: 30px; /* Espaçamento abaixo do link */
+}
+
+.login-button {
+    background: linear-gradient(to right, rgb(155, 240, 255), rgb(155, 54, 146)); /* Fundo em degradê horizontal */
+    border: none; /* Remove borda padrão */
+    padding: 15px; /* Espaçamento interno */
+    font-size: 16px; /* Tamanho do texto */
+    font-weight: bold; /* Texto em negrito */
+    text-align: center; /* Centraliza o texto */
+    color: white; /* Cor do texto */
+    border-radius: 5px; /* Cantos arredondados */
+}
+
+.login-button:hover {
+    box-shadow: 0 0 4px 0px black; /* Adiciona sombra ao passar o mouse */
+    cursor: pointer; /* Muda o cursor para mãozinha */
+}
+
+.sem-login {
+    text-align: center; /* Centraliza o texto */
+    margin-top: 40px; /* Espaçamento acima */
+    color: black; /* Cor do texto */
+}
+
+.registre-se {
+    text-decoration: none; /* Remove sublinhado */
+    color: rgb(52, 52, 153); /* Define cor azul */
+    font-size: 16px; /* Tamanho da fonte */
+    font-weight: bold; /* Texto em negrito */
+}
